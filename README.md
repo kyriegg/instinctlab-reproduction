@@ -1,21 +1,21 @@
 # InstinctLab Reproduction — *Hiking in the Wild* (Project Instinct, G1 Parkour)
 
-本仓库是对 Project Instinct 论文 *Hiking in the Wild* 官方代码 [project-instinct/InstinctLab](https://github.com/project-instinct/InstinctLab) 的**原样复现**记录：
-任务 `Instinct-Parkour-Target-Amp-G1-v0`（Unitree G1，深度相机 + 本体感知，AMP 风格奖励），4096 环境、30000 次迭代，在单张 RTX 4090 上从头训练。
+**English** | [中文](README_zh.md)
 
-除了运行必需的补丁外不改任何超参；唯一的训练偏差是 `save_interval=1000`（上游 5000），只影响存档频率。
+This repository documents a **faithful reproduction** of the official code of Project Instinct's *Hiking in the Wild*, [project-instinct/InstinctLab](https://github.com/project-instinct/InstinctLab).
+The task is `Instinct-Parkour-Target-Amp-G1-v0`: Unitree G1, depth camera + proprioception, AMP-style rewards. It was trained from scratch on a single RTX 4090 with 4096 envs for 30000 iterations.
 
-> This is a faithful reproduction of the official InstinctLab parkour task. Final checkpoint, training curves, evaluation scripts/results, server setup scripts and patches are included.
+No hyperparameters were changed apart from the patches needed to run. The only training deviation is `save_interval=1000` (upstream default: 5000), which only affects how often checkpoints are saved.
 
-## 1. 结果速览
+## 1. Results at a glance
 
-最终策略 `checkpoints/model_30000.pt`：
+Final policy: `checkpoints/model_30000.pt`.
 
-**原版训练地形评估**（`eval/eval_full.py`，4096 环境，15000 步，curriculum 地形）：61612 个回合，摔倒率 **1.9%**，平均地形等级 6.18（训练结束时 6.03）。
+**Original training-terrain evaluation** (`eval/eval_full.py`, 4096 envs, 15000 steps, curriculum terrain): 61612 episodes, fall rate **1.9%**, mean terrain level 6.18 (6.03 at the end of training).
 
-**按论文协议评估**（`eval/eval_paper.py`：每种地形 1000 个机器人，固定在最高难度 level 9，关闭 curriculum，10000 步）：
+**Paper-protocol evaluation** (`eval/eval_paper.py`: 1000 robots per terrain type, pinned to the hardest level 9, curriculum disabled, 10000 steps):
 
-| 地形 | 本复现 episode success (%) | 论文 Table I (%) |
+| Terrain | This reproduction, episode success (%) | Paper Table I (%) |
 |---|---|---|
 | Rough (perlin_rough) | 99.95 | ≈100 |
 | Gap (square_gaps) | 99.76 | ≈100 |
@@ -27,95 +27,98 @@
 | Small Box | 79.52 | 99.09 |
 | Ramp | 84.49 | 100 |
 
-到达目标时间约 4.6–5.7 s，与论文同量级。论文没有给出成功的定义和评估难度，协议差异可能是 Box/Ramp 差距的部分原因；论文还提到部署前做过后训练（post-training），本仓库没有做。详细分析见 [`docs/README_2026-09-24_play与评估.md`](docs/README_2026-09-24_play与评估.md)。
+Goal-reaching times are about 4.6–5.7 s, the same order as in the paper.
+The paper does not define "success" or the evaluation difficulty, so protocol differences may explain part of the Box/Ramp gap.
+The paper also mentions a post-training stage before deployment, which is not done here.
+Detailed analysis (in Chinese): [`docs/README_2026-09-24_play与评估.md`](docs/README_2026-09-24_play与评估.md).
 
-**视频**（Play 版任务，笔记本本地渲染）：`videos/model_3000_play_1env.mp4`（第 3000 次迭代，明显发抖）、`videos/model_30000_play_1env.mp4`（最终模型）。
+**Videos** (Play task, rendered locally on a laptop): `videos/model_3000_play_1env.mp4` (iteration 3000, visibly jittery) and `videos/model_30000_play_1env.mp4` (final model).
 
-## 2. 版本
+## 2. Versions
 
-| 组件 | 版本 |
+| Component | Version |
 |---|---|
-| IsaacLab | `isaac-sim/IsaacLab` @ `9be0de5`（isaaclab 0.38.0，即 2.1 系列） |
-| InstinctLab | `project-instinct/InstinctLab` @ `74bca3e`（release v1.0） |
-| instinct_rl | `project-instinct/instinct_rl` @ `909a7ac`（release v1.0） |
+| IsaacLab | `isaac-sim/IsaacLab` @ `9be0de5` (isaaclab 0.38.0, i.e. the 2.1 series) |
+| InstinctLab | `project-instinct/InstinctLab` @ `74bca3e` (release v1.0) |
+| instinct_rl | `project-instinct/instinct_rl` @ `909a7ac` (release v1.0) |
 | Isaac Sim | 4.5.0 |
 | PyTorch | 2.5.1 |
-| 训练硬件 | AutoDL RTX 4090 24GB，4096 envs ≈ 6.4 s/iter，峰值显存 22.2 GB，30000 iters ≈ 53 h |
+| Training hardware | AutoDL RTX 4090 24 GB; 4096 envs ≈ 6.4 s/iter, peak VRAM 22.2 GB, 30000 iters ≈ 53 h |
 
-## 3. 目录
+## 3. Repository layout
 
-| 路径 | 内容 |
+| Path | Contents |
 |---|---|
-| `checkpoints/model_30000.pt` | 最终策略（58 MB） |
-| `training/agent.yaml`, `env.yaml` | 训练时实际使用的完整配置（instinct_rl 自动导出） |
-| `training/scalars.csv.gz` | TensorBoard 全部 118 个标量导出成 CSV（原 tfevents 270 MB 太大，未上传） |
-| `training/train_0920_011629.log.gz` | 完整训练终端日志 |
-| `patches/` | 相对上游的本地改动（见第 4 节） |
-| `server_setup/` | Linux 服务器一键部署：`setup_server.sh` / `verify_env.sh` / `bench.sh` / `train.sh`，动作参考数据 `parkour_motion_reference.zip` |
-| `run_instinct.ps1` | Windows 笔记本启动脚本（隔离 user site-packages，见第 5 节） |
-| `eval/` | `eval_full.py`（原版地形）、`eval_paper.py`（论文协议）、`record_joints.py`（录关节轨迹）及 3k/15k/30k 的结果 |
-| `videos/` | play 视频 |
-| `docs/` | 详细工作记录（中文） |
-| `logs/` | 安装、smoke test、play 日志 |
+| `checkpoints/model_30000.pt` | Final policy (55 MB) |
+| `training/agent.yaml`, `env.yaml` | The full configs actually used in training (auto-exported by instinct_rl) |
+| `training/scalars.csv.gz` | All 118 TensorBoard scalars exported to CSV (the raw 270 MB tfevents file is too large and was not uploaded) |
+| `training/train_0920_011629.log.gz` | Full training console log |
+| `patches/` | Local changes relative to upstream (see Section 4) |
+| `server_setup/` | One-shot Linux server setup: `setup_server.sh` / `verify_env.sh` / `bench.sh` / `train.sh`, plus the motion reference data `parkour_motion_reference.zip` |
+| `run_instinct.ps1` | Windows laptop launcher that isolates the user site-packages (see Section 6) |
+| `eval/` | `eval_full.py` (original terrain), `eval_paper.py` (paper protocol), `record_joints.py` (records joint trajectories), and results for checkpoints 3k / 15k / 30k |
+| `videos/` | Play videos |
+| `docs/` | Detailed work notes (Chinese) |
+| `logs/` | Install, smoke-test and play logs |
 
-## 4. 相对上游的改动
+## 4. Changes relative to upstream
 
-训练服务器上只用了两处补丁（`server_setup/instinctlab_required.patch`；训练时的实际 diff 见 `patches/training_run_*.diff`）：
+Only two patches were used on the training server (`server_setup/instinctlab_required.patch`; the actual diffs at training time are in `patches/training_run_*.diff`):
 
-1. `g1_parkour_target_amp_cfg.py`：动作参考数据路径从写死的 `~/Datasets` 改成读环境变量 `INSTINCT_MOTION_DIR`（数据见 `server_setup/parkour_motion_reference.zip`）。
-2. `terrains/terrain_importer.py`：`mesh.remove_duplicate_faces()` → `mesh.update_faces(mesh.unique_faces())`（新版 trimesh 删除了旧 API）。
+1. `g1_parkour_target_amp_cfg.py`: the motion reference data path is read from the environment variable `INSTINCT_MOTION_DIR` instead of the hard-coded `~/Datasets`. The data is in `server_setup/parkour_motion_reference.zip`.
+2. `terrains/terrain_importer.py`: `mesh.remove_duplicate_faces()` → `mesh.update_faces(mesh.unique_faces())`, because newer trimesh versions removed the old API.
 
-仅笔记本使用（`patches/IsaacLab_9be0de5_laptop_only.diff`，**服务器上不要用**）：
-- `apps/isaaclab.python.headless.kit` 里把 `app.vulkan` 关掉，规避 Intel 核显 + NVIDIA 独显的 "Multiple ICDs" Vulkan 冲突；
-- `asset_converter_base.py` 把写死的 `/tmp/IsaacLab` 换成 `tempfile.gettempdir()`（Windows 可移植性）。
+Laptop only (`patches/IsaacLab_9be0de5_laptop_only.diff`, **do not use it on a server**):
+- `app.vulkan` is disabled in `apps/isaaclab.python.headless.kit`, to work around the "Multiple ICDs" Vulkan conflict between the Intel iGPU and the NVIDIA dGPU.
+- `asset_converter_base.py`: the hard-coded `/tmp/IsaacLab` is replaced with `tempfile.gettempdir()` so that it works on Windows.
 
-## 5. 复现步骤
+## 5. How to reproduce
 
-### 训练（Linux 服务器，推荐 24GB+ 显存）
+### Training (Linux server, 24 GB+ VRAM recommended)
 
 ```bash
 cd server_setup
-bash setup_server.sh      # 装依赖、克隆三个仓库并固定 commit、打补丁、解压数据
-bash verify_env.sh        # 必须全部 PASS
-bash bench.sh 4096 20     # 测显存和 s/iter
-bash train.sh             # tmux 里启动完整训练；本复现额外加了 agent.save_interval=1000
+bash setup_server.sh      # install deps, clone the three repos at the pinned commits, apply patches, unpack data
+bash verify_env.sh        # everything must PASS
+bash bench.sh 4096 20     # measure VRAM and s/iter
+bash train.sh             # start full training in tmux; this run additionally sets agent.save_interval=1000
 ```
 
-断点续训：`bash train.sh --resume --load_run <run_dir> --checkpoint model_N.pt`。详见 [`server_setup/README.md`](server_setup/README.md)。
+Resume: `bash train.sh --resume --load_run <run_dir> --checkpoint model_N.pt`. See [`server_setup/README.md`](server_setup/README.md) (in Chinese) for details.
 
-### 评估
+### Evaluation
 
-把 `eval/*.py` 放进 InstinctLab 仓库根目录运行（`--load_run` 指向放 `model_30000.pt` 的目录的绝对路径）：
+Run the scripts in `eval/` from the InstinctLab repo root. `--load_run` is the absolute path of the directory that holds `model_30000.pt`.
 
 ```bash
-# 论文协议（每组 3 种地形，共 3 组，见 eval/results_paper/）
+# Paper protocol (3 terrain types per run, 3 runs in total; see eval/results_paper/)
 python eval_paper.py --task=Instinct-Parkour-Target-Amp-G1-v0 --load_run=/abs/run --checkpoint=model_30000.pt \
     --terrains boxes mesh_boxes hf_pyramid_slope_inv --envs_per_terrain 1000 --steps 10000 --headless
-# 原版 curriculum 地形
+# Original curriculum terrain
 python eval_full.py --task=Instinct-Parkour-Target-Amp-G1-v0 --load_run=/abs/run --checkpoint=model_30000.pt \
     --num_envs 4096 --steps 15000 --headless
 ```
 
-### 本地 play / 录视频（Windows 笔记本，8GB 显存）
+### Local play / video recording (Windows laptop, 8 GB VRAM)
 
-原版 200 块地形在 8GB 显存上会 OOM（深度相机 + 高度扫描的 Warp BVH），只能用 Play 版任务：
+The original 200-tile terrain runs out of memory on 8 GB of VRAM (the Warp BVH for the depth camera and height scanner does not fit), so only the Play task works:
 
 ```powershell
-$env:VK_ICD_FILENAMES = "<DriverStore 里 NVIDIA 的 nv-vk64.json>"   # 双显卡笔记本强制走 NVIDIA Vulkan
+$env:VK_ICD_FILENAMES = "<NVIDIA nv-vk64.json in the DriverStore>"   # force NVIDIA Vulkan on hybrid-GPU laptops
 .\run_instinct.ps1 InstinctLab\source\instinctlab\instinctlab\tasks\parkour\scripts\play.py `
   --task=Instinct-Parkour-Target-Amp-G1-Play-v0 --load_run=<abs path to run dir> `
   --checkpoint=model_30000.pt --num_envs=1 --headless --video --video_length=500
 ```
 
-## 6. 踩过的坑
+## 6. Pitfalls
 
-- **user site-packages 抢包**：Windows 上如果用户目录的 site-packages 里装过别的 IsaacLab（editable），它会在 `sys.meta_path` 里抢在 conda 环境之前被导入，报 `No module named 'omni.physics.tensors.api'`。只清 `PYTHONPATH` 不够，必须 `PYTHONNOUSERSITE=1`（`run_instinct.ps1` 做的就是这个）。任何新环境先跑 `python -c "import isaaclab; print(isaaclab.__file__)"` 确认。
-- **8GB 显存跑原版任务会把整台机器卡死**：不是 num_envs 的问题（10 个环境也会），而是 10×20 地形网格的 raycast BVH 太大；Windows 上 D3D12 GPU pagefault 会让系统挂死，只能硬重启。
-- **AutoDL 容器无法渲染**：Isaac Sim 4.5 的 RTX 渲染器在 `librtx.scenedb.plugin.so` 段错误（试过驱动 535/580/595），连空场景 `--enable_cameras` 都崩；无渲染训练/评估不受影响。Vulkan ICD 要用 `libEGL_nvidia.so.0` 而不是 `libGLX_nvidia.so.0`。
-- **AutoDL 默认 pip 源极慢**：换清华源；`flatdict==4.0.1` 需要 `setuptools<81` + `--no-build-isolation`；instinct_rl 依赖没锁版本，用 `server_setup/constraints.txt` 锁住 onnx/protobuf。
+- **User site-packages shadowing the right package.** On Windows, an editable IsaacLab installed in the user site-packages is imported before the conda env's copy, which gives `No module named 'omni.physics.tensors.api'`. Clearing `PYTHONPATH` is not enough; you need `PYTHONNOUSERSITE=1`, which is what `run_instinct.ps1` sets. In any new environment, check first with `python -c "import isaaclab; print(isaaclab.__file__)"`.
+- **Running the original task on 8 GB VRAM freezes the whole machine.** The cause is not `num_envs` (it also happens with 10 envs). It is the raycast BVH of the 10×20 terrain grid. On Windows, the resulting D3D12 GPU page fault hangs the system and needs a hard reboot.
+- **AutoDL containers cannot render.** Isaac Sim 4.5's RTX renderer segfaults in `librtx.scenedb.plugin.so` with drivers 535, 580 and 595, even on an empty scene with `--enable_cameras`. Headless training and evaluation are not affected. The Vulkan ICD must point to `libEGL_nvidia.so.0`, not `libGLX_nvidia.so.0`.
+- **AutoDL's default pip mirror is very slow.** Switch to the Tsinghua mirror. `flatdict==4.0.1` needs `setuptools<81` + `--no-build-isolation`. instinct_rl's dependencies are not pinned, so `server_setup/constraints.txt` pins onnx and protobuf.
 
-## 7. 致谢与许可
+## 7. Acknowledgements and license
 
-代码、补丁和动作参考数据均来自 / 派生自 [project-instinct/InstinctLab](https://github.com/project-instinct/InstinctLab) 与 [project-instinct/instinct_rl](https://github.com/project-instinct/instinct_rl)，遵循其 **CC BY-NC 4.0** 许可（见 `LICENSE`），仅限非商业用途。请引用原论文 *Hiking in the Wild*（Project Instinct）。
+The code, patches and motion reference data come from, or are derived from, [project-instinct/InstinctLab](https://github.com/project-instinct/InstinctLab) and [project-instinct/instinct_rl](https://github.com/project-instinct/instinct_rl). They are released under **CC BY-NC 4.0** (see `LICENSE`), so non-commercial use only. Please cite the original paper, *Hiking in the Wild* (Project Instinct).
 
-本复现训练出的策略后续被用作 [sonic-perception-student](https://github.com/kyriegg/sonic-perception-student) 中 DAgger 蒸馏的 teacher。
+The policy trained here was later used as the teacher for DAgger distillation in [sonic-perception-student](https://github.com/kyriegg/sonic-perception-student).
