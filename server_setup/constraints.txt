@@ -1,0 +1,5 @@
+# Versions taken from the laptop env (instinct_repro) that reached "Learning iteration" in the smoke test.
+# Left unpinned on purpose: numpy (that env runs 2.2.6 even though isaaclab metadata says <2).
+onnx==1.16.1
+protobuf==4.25.9
+trimesh==5.1.0

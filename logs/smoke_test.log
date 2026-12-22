@@ -1,0 +1,1007 @@
+[Warning] [simulation_app.simulation_app] Modules: ['omni.kit_app'] were loaded before SimulationApp was started and might not be loaded correctly.
+[Warning] [simulation_app.simulation_app] Please check to make sure no extra omniverse or pxr modules are imported before the call to SimulationApp(...)
+Loading user config located at: 'd:/anconda/envs/instinct_repro/lib/site-packages/omni/data/Kit/Isaac-Sim/4.5/user.config.json'
+[Info] [carb] Logging to file: d:/anconda/envs/instinct_repro/lib/site-packages/omni/logs/Kit/Isaac-Sim/4.5/kit_20260917_223916.log
+2026-09-17 20:39:16 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+2026-09-17 20:39:16 [37ms] [Warning] [omni.ext.plugin] [ext: isaaclab_contrib] Extensions config 'extension.toml' doesn't exist 'd:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab_contrib' or 'd:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab_contrib/config'
+2026-09-17 20:39:16 [38ms] [Warning] [omni.ext.plugin] [ext: rendering_modes] Extensions config 'extension.toml' doesn't exist 'd:/robot paper/instinct_repro/isaaclab_instinct/apps/rendering_modes' or 'd:/robot paper/instinct_repro/isaaclab_instinct/apps/rendering_modes/config'
+2026-09-17 20:39:17 [826ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-09-17 20:39:18 [1,803ms] [Warning] [omni.datastore] OmniHub is inaccessible
+2026-09-17 20:39:18 [2,066ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-09-17 20:39:38 [21,693ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+2026-09-17 20:39:38 [21,693ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+2026-09-17 20:39:38 [21,693ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+2026-09-17 20:39:38 [21,693ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 581.80        | Graphics API: D3D12
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 4060 Laptop.. | Yes: 0 |     | 7957    MB | 10de      | a1340100.. |
+|     |                                  |        |     |            | 28e0      | 0          |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | Intel(R) Iris(R) Xe Graphics     |        |     | 128     MB | 8086      | 5d2b0100.. |
+|     |                                  |        |     |            | a7a0      | 0          |
+|     |                                  |        |     |            | N/A       |            |
+|---------------------------------------------------------------------------------------------|
+| 2   | Intel(R) Iris(R) Xe Graphics     |        |     | 128     MB | 8086      | 1f360200.. |
+|     |                                  |        |     |            | a7a0      | 0          |
+|     |                                  |        |     |            | N/A       |            |
+|=============================================================================================|
+| OS: Windows 11 Home China, Version: 10.0 (25H2), Build: 26200, Kernel: 10.0.26100.9457
+| Processor: 13th Gen Intel(R) Core(TM) i7-13700H
+| Cores: 14 | Logical Cores: 20
+|-----[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: D:\robot paper\instinct_repro\IsaacLab_instinct\apps\isaaclab.python.headless.kit
+Failed to import RslRlVecEnvWrapper, ignoring...
+[INFO]: Parsing configuration from: instinctlab.tasks.parkour.config.g1.g1_parkour_target_amp_cfg:G1ParkourEnvCfg
+[INFO]: Parsing configuration from: instinctlab.tasks.parkour.config.g1.agents.instinct_rl_amp_cfg:G1ParkourPPORunnerCfg
+----------------------------------------------------------------------------------------|
+| Total Memory (MB): 16108 | Free Memory: 4706
+| Total Page/Swap (MB): 52972 | Free Page/Swap: 35412
+|---------------------------------------------------------------------------------------------|
+2026-09-17 20:39:42 [26,013ms] [Error] [gpu.foundation.plugin] DriverShaderCacheManager::init() called without a shutdown()!
+Warp CUDA error 2: out of memory (in function alloc_device_async, C:\g\125839681\warp\native\warp.cu:527)
+2026-09-17 20:39:42 [26,197ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+2026-09-17 20:39:42 [26,197ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+2026-09-17 20:39:42 [26,197ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+2026-09-17 20:39:42 [26,197ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Iris(R) Xe Graphics
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 581.80        | Graphics API: D3D12
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 4060 Laptop.. | Yes: 0 |     | 7957    MB | 10de      | a1340100.. |
+|     |                                  |        |     |            | 28e0      | 0          |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | Intel(R) Iris(R) Xe Graphics     |        |     | 128     MB | 8086      | 5d2b0100.. |
+|     |                                  |        |     |            | a7a0      | 0          |
+|     |                                  |        |     |            | N/A       |            |
+|---------------------------------------------------------------------------------------------|
+| 2   | Intel(R) Iris(R) Xe Graphics     |        |     | 128     MB | 8086      | 1f360200.. |
+|     |                                  |        |     |            | a7a0      | 0          |
+|     |                                  |        |     |            | N/A       |            |
+|=============================================================================================|
+| OS: Windows 11 Home China, Version: 10.0 (25H2), Build: 26200, Kernel: 10.0.26100.9457
+| Processor: 13th Gen Intel(R) Core(TM) i7-13700H
+| Cores: 14 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 16108 | Free Memory: 4067
+| Total Page/Swap (MB): 52972 | Free Page/Swap: 34961
+|---------------------------------------------------------------------------------------------|
+2026-09-17 20:39:43 [27,345ms] [Warning] [omni.graph.visualization.nodes._impl.extension] No Viewport Window to add omni.graph.visualization.nodes-2.1.1 scene to
+2026-09-17 20:39:44 [28,002ms] [Warning] [omni.ext._impl._internal] Found class `WrappedClass` derived from `omni.ext.IExt` in module: 'omni.kit.window.content_browser', but it was imported from other extension: 'D:\anconda\envs\instinct_repro\Lib\site-packages\omni\kernel\py\omni\kit\app\_impl\__init__.py', which is not a subpath to: 'd:\anconda\envs\instinct_repro\lib\site-packages\isaacsim\extscache\omni.kit.window.content_browser-2.10.3+d02c707b'. Do not import `IExt` derived class from other extension in your public namespace.
+Traceback (most recent call last):
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 66, in <lambda>
+    lambda event, obj=weakref.proxy(self): obj._initialize_callback(event),
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 273, in _initialize_callback
+    self._initialize_impl()
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/ray_caster/ray_caster.py", line 149, in _initialize_impl
+    self._initialize_rays_impl()
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/ray_caster/ray_caster.py", line 203, in _initialize_rays_impl
+    self.ray_starts, self.ray_directions = self.cfg.pattern_cfg.func(self.cfg.pattern_cfg, self._device)
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/ray_caster/patterns/patterns.py", line 45, in grid_pattern
+    y = torch.arange(start=-cfg.size[1] / 2, end=cfg.size[1] / 2 + 1.0e-9, step=cfg.resolution, device=device)
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 66, in <lambda>
+    lambda event, obj=weakref.proxy(self): obj._initialize_callback(event),
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 273, in _initialize_callback
+    self._initialize_impl()
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/contact_sensor/contact_sensor.py", line 252, in _initialize_impl
+    super()._initialize_impl()
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 227, in _initialize_impl
+    self._is_outdated = torch.ones(self._num_envs, dtype=torch.bool, device=self._device)
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 66, in <lambda>
+    lambda event, obj=weakref.proxy(self): obj._initialize_callback(event),
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 273, in _initialize_callback
+    self._initialize_impl()
+  File "D:\robot paper\instinct_repro\InstinctLab\source\instinctlab\instinctlab\sensors\volume_points\volume_points.py", line 97, in _initialize_impl
+    super()._initialize_impl()
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 227, in _initialize_impl
+    self._is_outdated = torch.ones(self._num_envs, dtype=torch.bool, device=self._device)
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 66, in <lambda>
+    lambda event, obj=weakref.proxy(self): obj._initialize_callback(event),
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 273, in _initialize_callback
+    self._initialize_impl()
+  File "D:\robot paper\instinct_repro\InstinctLab\source\instinctlab\instinctlab\sensors\noisy_camera\noisy_grouped_raycaster_camera.py", line 26, in _initialize_impl
+    super()._initialize_impl()  # type: ignore
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/ray_caster/ray_caster.py", line 121, in _initialize_impl
+    super()._initialize_impl()
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sensors/sensor_base.py", line 227, in _initialize_impl
+    self._is_outdated = torch.ones(self._num_envs, dtype=torch.bool, device=self._device)
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-09-17 20:41:55 [159,047ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,048ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,049ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,050ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,051ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,052ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,053ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,054ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,055ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,056ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,057ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,058ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,059ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,060ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,061ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,062ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,063ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,064ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,065ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,066ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,067ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,068ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,069ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,070ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,071ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 360 for cMassLocalPosePosDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 678
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mRbIndicesDev
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,072ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 40 for mRbRecordsDev
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiDirtyFlagsDev
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 120 for mArtiLinksDirtyFlagsDev
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mDirtyArtiGpuIndices
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\CudaCommon.h: 74
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 4 for mArtiIndicesDev
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 215
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 188
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,073ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 197
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 198
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 199
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 200
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 201
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 202
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 203
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 204
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 205
+2026-09-17 20:41:55 [159,075ms] [Error] [omni.physx.tensors.plugin] CUDA error: an illegal memory access was encountered: C:\g\134469507\omni\extensions\runtime\source\omni.physx.tensors\plugins\gpu\GpuRigidBodyView.cpp: 206
+2026-09-17 20:41:57 [160,679ms] [Error] [omni.kit.imgui_renderer.plugin] ResourceLoader::endAndSubmit - Failed to wait for fence.
+2026-09-17 20:41:57 [160,679ms] [Error] [omni.kit.imgui_renderer.plugin] loadBuffer: Failed to end and submit.
+2026-09-17 20:41:57 [160,679ms] [Error] [omni.kit.imgui_renderer.plugin] uploadData: failed to load buffer 0
+2026-09-17 20:41:57 [160,680ms] [Error] [omni.kit.renderer.plugin] acquireNextFrameBufferNoWait: Failed to begin frame command list.
+2026-09-17 20:41:57 [160,683ms] [Error] [gpu.foundation.plugin] A GPU crash occurred. Exiting the application...
+Reasons for the failure: a device lost, out of memory, or an unexpected bug.
+2026-09-17 20:41:57 [160,685ms] [Warning] [gpu.foundation.plugin] polling aftermath dump status ...
+2026-09-17 20:41:57 [160,687ms] [Error] [carb.graphics-direct3d.plugin] HRESULT: 0x80004005
+2026-09-17 20:41:57 [160,687ms] [Error] [carb.graphics-direct3d.plugin] CommandList::Close() failed.
+2026-09-17 20:41:57 [160,687ms] [Error] [omni.kit.imgui_renderer.plugin] ResourceLoader::endAndSubmit - Failed to end command list.
+2026-09-17 20:41:57 [160,687ms] [Error] [omni.kit.imgui_renderer.plugin] uploadData: failed to end and submit ResourceLoader
+2026-09-17 20:41:57 [160,758ms] [Warning] [carb.graphics-direct3d.plugin] GPU pagefault occured on virtual address(0x0000000000003000)
+2026-09-17 20:41:57 [160,758ms] [Warning] [carb.graphics-direct3d.plugin] GPU pagefault no associated data found closest allocations were:
+2026-09-17 20:41:57 [160,758ms] [Warning] [carb.graphics-direct3d.plugin] 1: AddressRange(0x0000000000000000 - 0x0000000000000000) with name(dummy to ignore)
+2026-09-17 20:41:57 [160,758ms] [Warning] [carb.graphics-direct3d.plugin] 2: AddressRange(0xffffffffffffffff - 0xffffffffffffffff) with name(dummy to ignore)
+2026-09-17 20:41:57 [160,758ms] [Warning] [carb.graphics-direct3d.plugin] aftermath reports no active shader during GPU crash
+2026-09-17 20:41:57 [160,759ms] [Error] [carb.graphics-direct3d.plugin] GPU crash is detected. Trying to write crash dump into: d:/anconda/envs/instinct_repro/lib/site-packages/omni/logs/Kit/Isaac-Sim/4.5/kit_20260917_223916-0.nv-gpudmp
+2026-09-17 20:41:57 [160,770ms] [Error] [carb.graphics-direct3d.plugin] GPU crash dump is successfully written
+Windows fatal exception: access violation
+
+Thread 0x00008824 (most recent call first):
+  File "D:\anconda\envs\instinct_repro\lib\concurrent\futures\thread.py", line 81 in _worker
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 953 in run
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 1016 in _bootstrap_inner
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 973 in _bootstrap
+
+Thread 0x000033c0 (most recent call first):
+  File "D:\anconda\envs\instinct_repro\lib\concurrent\futures\thread.py", line 81 in _worker
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 953 in run
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 1016 in _bootstrap_inner
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 973 in _bootstrap
+
+Thread 0x000037e0 (most recent call first):
+  File "D:\anconda\envs\instinct_repro\lib\concurrent\futures\thread.py", line 81 in _worker
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 953 in run
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 1016 in _bootstrap_inner
+  File "D:\anconda\envs\instinct_repro\lib\threading.py", line 973 in _bootstrap
+
+Thread 0x00004638 (most recent call first):
+  File "d:/anconda/envs/instinct_repro/lib/site-packages/isaacsim/exts/isaacsim.core.api/isaacsim/core/api/simulation_context/simulation_context.py", line 864 in play
+  File "d:/anconda/envs/instinct_repro/lib/site-packages/isaacsim/exts/isaacsim.core.api/isaacsim/core/api/simulation_context/simulation_context.py", line 601 in reset
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/sim/simulation_context.py", line 516 in reset
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/envs/manager_based_env.py", line 157 in __init__
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab/isaaclab/envs/manager_based_rl_env.py", line 79 in __init__
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\gymnasium\envs\registration.py", line 735 in make
+  File "D:\robot paper\instinct_repro\InstinctLab\scripts\instinct_rl\train.py", line 183 in main
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab_tasks/isaaclab_tasks/utils/hydra.py", line 101 in hydra_main
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\core\utils.py", line 189 in run_job
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\_internal\hydra.py", line 119 in run
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\_internal\utils.py", line 458 in <lambda>
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\_internal\utils.py", line 220 in run_and_report
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\_internal\utils.py", line 457 in _run_app
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\_internal\utils.py", line 394 in _run_hydra
+  File "D:\anconda\envs\instinct_repro\lib\site-packages\hydra\main.py", line 94 in decorated_main
+  File "d:/robot paper/instinct_repro/isaaclab_instinct/source/isaaclab_tasks/isaaclab_tasks/utils/hydra.py", line 104 in wrapper
+  File "D:\robot paper\instinct_repro\InstinctLab\scripts\instinct_rl\train.py", line 249 in <module>

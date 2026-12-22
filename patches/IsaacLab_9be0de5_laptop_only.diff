@@ -1,0 +1,42 @@
+diff --git a/apps/isaaclab.python.headless.kit b/apps/isaaclab.python.headless.kit
+index 9e9b07f04..d49a05abe 100644
+--- a/apps/isaaclab.python.headless.kit
++++ b/apps/isaaclab.python.headless.kit
+@@ -75,8 +75,10 @@ renderer.enabled = "rtx"
+ # Avoid warning on shutdown from audio context
+ app.audio.enabled = false
+ 
+-# Enable Vulkan - avoids torch+cu12 error on windows
+-app.vulkan = true
++# Vulkan disabled: this machine hits an intermittent "Multiple ICDs" GPU-device-creation
++# failure on Vulkan (NVIDIA dGPU + Intel iGPU). Using torch+cu118 (not cu12x) instead of
++# Vulkan avoids the original torch+cu12 error this flag was meant to work around.
++app.vulkan = false
+ 
+ # hide NonToggleable Exts
+ exts."omni.kit.window.extensions".hideNonToggleableExts = true
+diff --git a/source/isaaclab/isaaclab/sim/converters/asset_converter_base.py b/source/isaaclab/isaaclab/sim/converters/asset_converter_base.py
+index d96d540a9..2bbcb091c 100644
+--- a/source/isaaclab/isaaclab/sim/converters/asset_converter_base.py
++++ b/source/isaaclab/isaaclab/sim/converters/asset_converter_base.py
+@@ -9,6 +9,7 @@ import json
+ import os
+ import pathlib
+ import random
++import tempfile
+ from datetime import datetime
+ 
+ from isaaclab.sim.converters.asset_converter_base_cfg import AssetConverterBaseCfg
+@@ -64,9 +65,10 @@ class AssetConverterBase(abc.ABC):
+ 
+         # resolve USD directory name
+         if cfg.usd_dir is None:
+-            # a folder in "/tmp/IsaacLab" by the name: usd_{date}_{time}_{random}
++            # a folder in the OS temp dir (was hardcoded to Linux-only "/tmp/IsaacLab") by
++            # the name: usd_{date}_{time}_{random}
+             time_tag = datetime.now().strftime("%Y%m%d_%H%M%S")
+-            self._usd_dir = f"/tmp/IsaacLab/usd_{time_tag}_{random.randrange(10000)}"
++            self._usd_dir = os.path.join(tempfile.gettempdir(), "IsaacLab", f"usd_{time_tag}_{random.randrange(10000)}")
+         else:
+             self._usd_dir = cfg.usd_dir
+ 
